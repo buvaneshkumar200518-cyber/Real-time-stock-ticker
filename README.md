@@ -67,7 +67,7 @@ realtime-stock-ticker/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/VasanthaKumar1980/Realtime-stockticker-main.git
+   git clonehttps://github.com/buvaneshkumar200518-cyber/Real-time-stock-ticker.git
    cd Realtime-stockticker-main
    ```
 
