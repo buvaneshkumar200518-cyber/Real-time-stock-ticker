@@ -94,8 +94,7 @@ realtime-stock-ticker/
 ## 🔗 Links
 
 - 🌍 **Live Demo:** [https://realtimestockticker.netlify.app/](https://realtimestockticker.netlify.app/)
-- 💾 **GitHub Repository:** [https://github.com/VasanthaKumar1980/Realtime-stockticker-main](https://github.com/VasanthaKumar1980/Realtime-stockticker-main)
-
+- 💾 **GitHub Repository:**https://github.com/buvaneshkumar200518-cyber/Real-time-stock-ticker
 ---
 
 ## 🖼️ Screenshots
@@ -146,9 +145,9 @@ This project successfully demonstrates real-time data handling, user authenticat
 ## 👨‍💻 Author
 **Vasantha Kumar**  
 ## Contact
-- GitHub: [VasanthaKumar1980](https://github.com/VasanthaKumar1980)  
+- GitHub: [buvaneshkumar200518-cyber](https://github.com/buvaneshkumar200518-cyber)  
 - Netlify: [Live Demo](https://realtimestockticker.netlify.app/)  
-- Email: vk042966@gmail.com
+- Email: buvaneshkumar200518@gmail.com
 
 
 ---
